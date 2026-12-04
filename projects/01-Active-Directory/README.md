@@ -40,11 +40,9 @@ The environment operates within an isolated homelab network, with Windows Server
 
 ### Network Architecture
 
-<!-- Add the topology image after uploading it:
 ![Active Directory Network Topology](images/01-network-topology.png)
 
 *Figure 1 — Logical network architecture showing the physical infrastructure, Proxmox host, domain controller, and domain workstation.*
--->
 
 ## 3. Implementation
 
