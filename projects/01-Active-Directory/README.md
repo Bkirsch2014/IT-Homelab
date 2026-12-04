@@ -90,7 +90,7 @@ Joined PC01 to the Active Directory domain and verified domain authentication.
 
 Used the workstation to test Group Policy application and delegated administrative functions.
 
-![Active Directory OU Structure}(images/02-ad-structure.png)
+![Active Directory OU Structure](images/02-ad-structure.png)
 
 *figure 2 - Organizational Unit hierarchy for Desert Peak Solutions, demonstrating departmental organization, administrative account separation, and structured management of computers and security groups.*
 
