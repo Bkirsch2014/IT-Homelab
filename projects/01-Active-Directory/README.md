@@ -92,6 +92,10 @@ Used the workstation to test Group Policy application and delegated administrati
 
 *figure 2 - Organizational Unit hierarchy for Desert Peak Solutions, demonstrating departmental organization, administrative account separation, and structured management of computers and security groups.*
 
+![Group Policy](images/03-group-policy.png)
+
+*figure 3 - DPS-Workstation-Baseline GPO Linked to the Workstation Organizational unit, demonstrating centralized workstation policy targeting.*
+
 ## 4. Security & Troubleshooting
 
 ### Security Measures
