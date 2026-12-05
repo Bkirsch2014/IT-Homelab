@@ -5,6 +5,19 @@
 **Documentation Status:** Validation Evidence In Progress  
 **Platform:** Proxmox VE | Windows Server | Windows Client
 
+
+## Table of Contents
+
+1. [Overview](#1-overview)
+2. [Architecture & Technologies](#2-architecture--technologies)
+3. [Implementation](#3-implementation)
+4. [Security & Troubleshooting](#4-security--troubleshooting)
+5. [Validation & Results](#5-validation--results)
+6. [Skills & Future Improvements](#6-skills--future-improvements)
+
+---
+
+
 ## 1. Overview
 
 Designed and deployed a virtualized Windows Active Directory environment to simulate centralized IT administration for a fictional organization, Desert Peak Solutions (DPS).
