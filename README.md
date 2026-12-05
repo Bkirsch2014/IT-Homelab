@@ -25,7 +25,7 @@ Network topology diagram coming soon.
 
 | # | Project | Status | Documentation |
 |---|---|---|---|
-| 01 | Active Directory Enterprise Environment | Core Build Completed | [View Project](projects/01-Active-Directory/README.md) |
+| 01 | Active Directory Enterprise Environment | Completed | [View Project](projects/01-Active-Directory/README.md) |
 | 02 | Help Desk Ticketing Simulation | Planned | Coming Soon |
 | 03 | OPNsense Firewall & Network Segmentation | Planned | Coming Soon |
 | 04 | Linux Server Administration | Planned | Coming Soon |
