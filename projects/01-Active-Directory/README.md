@@ -149,6 +149,10 @@ Used RSAT on the domain-joined workstation and adjusted delegated permissions to
 
 *figure 4 - Domain authentication and policy verification from PC01.*
 
+![Delegated Administration](images/05-deligation-validation.png)
+
+*figure 5 - Validation of delegated administrative permissions, demonstrating authorized password management.*
+
 ### Validation Evidence
 
 <!-- Add sanitized screenshots here after capture:
