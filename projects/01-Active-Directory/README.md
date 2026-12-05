@@ -2,7 +2,7 @@
 # Project 01 — Active Directory Enterprise Environment
 
 **Project Status:** Completed  
-**Documentation Status:** Completed 
+**Documentation Status:** Completed
 **Platform:** Proxmox VE | Windows Server | Windows Client
 
 
@@ -73,6 +73,10 @@ Departments include:
 
 Created user accounts, administrative accounts, organizational units, and departmental security groups.
 
+![Active Directory OU Structure](images/02-ad-structure.png)
+
+*figure 2 - Organizational Unit hierarchy for Desert Peak Solutions, demonstrating departmental organization, administrative account separation, and structured management of computers and security groups.*
+
 ### Identity & Access Management
 
 Implemented global and domain local security groups to organize departmental membership and resource access permissions.
@@ -89,6 +93,10 @@ Configuration included password policy and workstation security settings.
 
 Applied Group Policy to the domain workstation and troubleshot policy processing issues.
 
+![Group Policy](images/03-group-policy.png)
+
+*figure 3 - DPS-Workstation-Baseline GPO Linked to the Workstation Organizational unit, demonstrating centralized workstation policy targeting.*
+
 ### Administrative Delegation
 
 Installed Remote Server Administration Tools (RSAT) on PC01 to support delegated administration.
@@ -100,14 +108,6 @@ Configured restricted help desk permissions for password management while preven
 Joined PC01 to the Active Directory domain and verified domain authentication.
 
 Used the workstation to test Group Policy application and delegated administrative functions.
-
-![Active Directory OU Structure](images/02-ad-structure.png)
-
-*figure 2 - Organizational Unit hierarchy for Desert Peak Solutions, demonstrating departmental organization, administrative account separation, and structured management of computers and security groups.*
-
-![Group Policy](images/03-group-policy.png)
-
-*figure 3 - DPS-Workstation-Baseline GPO Linked to the Workstation Organizational unit, demonstrating centralized workstation policy targeting.*
 
 ## 4. Security & Troubleshooting
 
@@ -165,27 +165,6 @@ Used RSAT on the domain-joined workstation and adjusted delegated permissions to
 ![Delegated Administration](images/05-deligation-validation.png)
 
 *figure 5 - Validation of delegated administrative permissions, demonstrating authorized password management.*
-
-### Validation Evidence
-
-<!-- Add sanitized screenshots here after capture:
-
-![Active Directory OU Structure](images/02-ad-structure.png)
-
-*Figure 2 — Departmental OUs and organized user and computer objects.*
-
-![Group Policy Configuration](images/03-group-policy.png)
-
-*Figure 3 — Group Policy objects configured for centralized security management.*
-
-![Domain Verification](images/04-domain-validation.png)
-
-*Figure 4 — Domain authentication and policy verification from PC01.*
-
-![Delegated Administration](images/05-delegation-validation.png)
-
-*Figure 5 — Delegated help desk administration and permission validation.*
--->
 
 ## 6. Skills & Future Improvements
 
