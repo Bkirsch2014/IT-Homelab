@@ -145,6 +145,10 @@ Used RSAT on the domain-joined workstation and adjusted delegated permissions to
 | Unauthorized group modification | Access denied as intended |
 | Fresh policy and DNS verification screenshots | Pending |
 
+![Group Policy Verification](images/04-domain-validation.png)
+
+*figure 4 - Domain authentication and policy verification from PC01.*
+
 ### Validation Evidence
 
 <!-- Add sanitized screenshots here after capture:
