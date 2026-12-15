@@ -48,7 +48,7 @@ Intake → Prioritize → Diagnose → Authorized action → User retest → Clo
 
 | Ticket | Issue | Priority | Status | Record |
 |---|---|---|---|---|
-| DPS-001 | User cannot sign in | pending | In progress | [DPS-001](incident-log/DPS-001.md) |
+| DPS-001 | arivera (Finance) cannot sign in to PC01-Client | pending | In progress | [DPS-001](incident-log/DPS-001.md) |
 | DPS-002 | Group access request with manager approval | pending | Planned | pending |
 | DPS-003 | Workstation policy issue | pending | Planned | pending |
 
@@ -63,4 +63,3 @@ pending
 ## 7. Lessons Learned & Next Steps
 
 pending
-
