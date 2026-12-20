@@ -1,6 +1,6 @@
 # Project 03 — Help Desk Ticketing Simulation
 
-**Project Status:** In progress  
+**Project Status:** Paused 
 **Documentation Status:** In progress  
 **Platform:** Proxmox VE | Windows Server | Windows Client
 
