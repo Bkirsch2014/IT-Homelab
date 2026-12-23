@@ -14,7 +14,8 @@ This repository serves as a centralized portfolio of my homelab projects, docume
 | Hypervisor | Proxmox VE |
 | Router | GL.iNet Beryl |
 | Network Switch | Cisco Catalyst |
-| Virtual Machines | Windows Server, Windows Client, Uptime Kuma, Bitwarden, Tailscale Gateway |
+| Virtual Machines | Windows Server, Windows Client, Uptime Kuma |
+| Containers | Uptime Kuma Vaultwarden, Tailscale Gateway |
 | Domain | bkirsch.local |
 
 ## Network Topology
