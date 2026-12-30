@@ -26,9 +26,9 @@ Network topology diagram coming soon.
 
 | # | Project | Status | Documentation |
 |---|---|---|---|
-| 01 | Active Directory Enterprise Environment | Completed | [View Project](projects/01-Active-Directory/README.md) |
-| 02 | Vulnerability Assessment | In progress | [View Project](projects/02-Vulnerability-Assessment/README.md). |
-| 03 | Help Desk Tickets | Paused | [View Project](projects/03-Help-Desk-Tickets/README.md). |
+| 01 | Active Directory Enterprise Environment | Completed | [View Project](01-Active-Directory/README.md) |
+| 02 | Vulnerability Assessment | In progress | [View Project](02-Vulnerability-Assessment/README.md). |
+| 03 | Help Desk Tickets | Paused | [View Project](03-Help-Desk-Tickets/README.md). |
 | 04 | OPNsense Firewall & Network Segmentation | Planned | Coming Soon |
 | 05 | Linux Server Administration | Planned | Coming Soon |
 | 06 | Infrastructure Monitoring & Security | Planned | Coming Soon |
