@@ -34,6 +34,38 @@ Network topology diagram coming soon.
 | 06 | Infrastructure Monitoring & Security | Planned | Coming Soon |
 
 ## Technical Skills
+## Project Highlights
+
+### 01. [Active Directory Enterprise Environment](01-Active-Directory/README.md)
+
+Built a Windows domain for a fictional company, applied Group Policy to a workstation, and gave a help desk account permission to reset passwords.
+
+<table>
+  <tr>
+    <th width="50%">Group Policy applied</th>
+    <th width="50%">Delegated password reset</th>
+  </tr>
+  <tr>
+    <td><a href="01-Active-Directory/images/04-domain-validation.png"><img src="01-Active-Directory/images/04-domain-validation.png" width="100%" alt="Command Prompt lists the Group Policy Objects applied to the workstation."></a></td>
+    <td><a href="01-Active-Directory/images/05-deligation-validation.png"><img src="01-Active-Directory/images/05-deligation-validation.png" width="100%" alt="Active Directory confirms a user's password was changed."></a></td>
+  </tr>
+</table>
+
+### 02. [Vulnerability Assessment](02-Vulnerability-Assessment/README.md) (in progress)
+
+Scanned the domain controller with Nmap, found an unneeded web server, and fixed a clock error that made domain time one hour fast.
+
+<table>
+  <tr>
+    <th width="50%">Before the time fix</th>
+    <th width="50%">After the time fix</th>
+  </tr>
+  <tr>
+    <td><a href="02-Vulnerability-Assessment/images/05-dc01-time-before.png"><img src="02-Vulnerability-Assessment/images/05-dc01-time-before.png" width="100%" alt="DC01 set to Pacific time and using its local clock."></a></td>
+    <td><a href="02-Vulnerability-Assessment/images/06-dc01-time-after.png"><img src="02-Vulnerability-Assessment/images/06-dc01-time-after.png" width="100%" alt="DC01 using time.windows.com with the correct time."></a></td>
+  </tr>
+</table>
+
 
 - Networking and TCP/IP
 - Virtualization and Proxmox VE
