@@ -33,7 +33,7 @@ Network topology diagram coming soon.
 | 05 | Linux Server Administration | Planned | Coming Soon |
 | 06 | Infrastructure Monitoring & Security | Planned | Coming Soon |
 
-## Technical Skills
+
 ## Project Highlights
 
 ### 01. [Active Directory Enterprise Environment](01-Active-Directory/README.md)
@@ -66,7 +66,7 @@ Scanned the domain controller with Nmap, found an unneeded web server, and fixed
   </tr>
 </table>
 
-
+## Technical Skills
 - Networking and TCP/IP
 - Virtualization and Proxmox VE
 - Windows Server and Active Directory
